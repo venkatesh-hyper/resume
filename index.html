@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<meta name="description" content="Venkatesh P — ML Engineer. RAG systems, vector search, LLMs, and production pipelines. 2,979 QPS · 0.31ms p50 · 55× cache speedup."/>
-<title>Venkatesh P · ML Engineer</title>
+<meta name="description" content="Venkatesh P — AI Systems Architect & Research ML Engineer. Bridging research-level ML depth with production full-stack software craftsmanship: low-latency vector indexes (2,979 QPS, 0.31ms), GWAS genomic modeling (87.6%), autonomous agent execution loops, and distributed cloud systems."/>
+<title>Venkatesh P · AI Systems Architect &amp; Research ML Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Barlow:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -46,7 +46,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content
 
 /* HERO */
 #hero{min-height:100vh;display:flex;align-items:center;padding:120px 64px 80px;border-bottom:1px solid var(--ink)}
-.hero-inner{width:100%;display:grid;grid-template-columns:1fr 300px;gap:80px;align-items:end}
+.hero-inner{width:100%;display:grid;grid-template-columns:1fr 320px;gap:64px;align-items:center}
 .hero-eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:32px}
 .hero-eyebrow::before{content:'';display:block;width:32px;height:1px;background:var(--ink)}
 h1{font-family:var(--serif);font-size:clamp(72px,10vw,130px);font-weight:700;line-height:.92;color:var(--ink);letter-spacing:-3px;margin-bottom:4px}
@@ -87,10 +87,14 @@ h1 em{font-style:italic;font-weight:400}
 
 /* METRICS */
 #metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
-.mc{padding:40px 44px;border-right:1px solid var(--ink);position:relative;transition:background .15s}
+.mc{padding:36px 40px;border-right:1px solid var(--ink);position:relative;transition:background .15s}
 .mc:last-child{border-right:none}
 .mc:hover{background:var(--surface)}
-.mv{font-family:var(--serif);font-size:clamp(48px,5vw,72px);font-weight:700;color:var(--ink);letter-spacing:-3px;display:block;line-height:.9;margin-bottom:12px}
+.mc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.mc-icon{color:var(--ink);width:24px;height:24px;display:flex;align-items:center;justify-content:center}
+.mc-icon svg{width:22px;height:22px}
+.mc-tag{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:1px;font-weight:700}
+.mv{font-family:var(--serif);font-size:clamp(44px,4.5vw,68px);font-weight:700;color:var(--ink);letter-spacing:-3px;display:block;line-height:.9;margin-bottom:12px}
 .mv span{font-family:var(--mono);font-size:18px;letter-spacing:0;font-weight:400;color:var(--muted)}
 .ml{font-family:var(--mono);font-size:10px;color:var(--ink);letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;font-weight:700}
 .mn{font-size:13px;color:var(--muted);line-height:1.5;font-weight:300}
@@ -163,7 +167,8 @@ h2 em{font-style:italic;font-weight:400;color:var(--muted)}
 #skills{background:var(--bg);border-top:1px solid var(--ink)}
 .skills-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px}
 .sg{margin-bottom:36px}
-.sgn{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.sgn{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink);letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.sgn svg{width:15px;height:15px;color:var(--ink);flex-shrink:0}
 .sp{display:flex;flex-wrap:wrap;gap:7px}
 .spill{font-family:var(--mono);font-size:11px;color:var(--muted);background:transparent;border:1px solid var(--rule);padding:5px 12px;letter-spacing:.3px;transition:all .15s;cursor:default}
 .spill:hover{border-color:var(--ink);color:var(--ink)}
@@ -181,12 +186,15 @@ h2 em{font-style:italic;font-weight:400;color:var(--muted)}
 /* ACHIEVEMENTS */
 #achievements{background:var(--bg2);border-top:1px solid var(--ink)}
 .ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
-.ach-card{padding:36px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transition:background .15s}
+.ach-card{padding:42px 36px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transition:background .15s;display:flex;flex-direction:column;justify-content:flex-start}
 .ach-card:hover{background:var(--card)}
-.ai{font-size:20px;margin-bottom:16px;display:block;filter:grayscale(1);transition:filter .2s}
-.ach-card:hover .ai{filter:grayscale(0)}
-.at{font-family:var(--serif);font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;letter-spacing:-.3px}
-.ad{font-size:13px;font-weight:300;color:var(--muted);line-height:1.7}
+.ach-card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.ai-icon{width:48px;height:48px;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);transition:all .18s ease}
+.ai-icon svg{width:24px;height:24px}
+.ach-card:hover .ai-icon{background:var(--ink);color:var(--bg)}
+.ach-num{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:1.5px;font-weight:700}
+.at{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--ink);margin-bottom:12px;letter-spacing:-.4px;line-height:1.2}
+.ad{font-size:13.5px;font-weight:300;color:var(--ink2);line-height:1.75}
 
 /* CONTACT */
 #contact{background:var(--bg);border-top:1px solid var(--ink)}
@@ -198,6 +206,9 @@ h2 em{font-style:italic;font-weight:400;color:var(--muted)}
 .clink{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;transition:padding-left .15s}
 .clink:first-child{border-top:1px solid var(--rule)}
 .clink:hover{padding-left:8px}
+.clink-icon{width:34px;height:34px;border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;color:var(--ink);flex-shrink:0;transition:all .15s}
+.clink:hover .clink-icon{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.clink-icon svg{width:16px;height:16px}
 .ci{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;min-width:56px}
 .cval{font-family:var(--mono);font-size:12px;color:var(--ink);font-weight:700}
 .carr{margin-left:auto;color:var(--rule);font-family:var(--mono);font-size:12px;transition:color .15s}
@@ -222,8 +233,8 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
   nav{padding:0 24px}
   .nav-links{display:none}
   #hero{padding:100px 24px 60px}
-  .hero-inner{grid-template-columns:1fr}
-  .profile-card{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:40px}
+  .profile-card{display:block;max-width:280px;margin-top:24px}
   section{padding:70px 24px}
   #metrics{grid-template-columns:repeat(2,1fr)}
   .mc:nth-child(2){border-right:none}
@@ -253,29 +264,41 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
   </ul>
   <div class="nav-right">
     <a href="assets/venkatesh_res.html" target="_blank" class="nav-ghost">View Resume</a>
-    <a href="assets/venkateshp_aiml_2026.pdf" download class="nav-cta">&#8595; Resume</a>
+    <a href="assets/venkateshp_aiml_2026.pdf" download class="nav-cta">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:4px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Resume
+    </a>
   </div>
 </nav>
 
 <section id="hero">
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-eyebrow">ML Engineer, GenAI developer &middot; Chennai, India</div>
+      <div class="hero-eyebrow">AI Systems Architect &middot; Research ML &middot; Full-Stack Software &middot; Chennai, India</div>
       <h1>Venkatesh <em>P.</em></h1>
-      <div class="hero-sub">GenAI Developer with a solid ML foundation, building production-ready LLM pipelines, RAG systems, and high-performance vector search. Focused on speed, scalability, and real-world impact.</div>
+      <div class="hero-sub">AI Engineer with production full-stack software skills &amp; ML Engineer who architects AI systems with research-level machine learning rigor.</div>
       <p class="hero-desc">
-        <strong>2,979 QPS. 0.31ms. 55&times; cache speedup.</strong> From medical RAG to semantic search over 42K papers &mdash;
-        I own the full stack: embeddings, vector indexes, FastAPI backends, and containerised MLOps on GCP.
-        Biotech background meets production-grade ML.
+        <strong>2,979 QPS. 0.31ms. 87.6% MS Risk Accuracy. 18/18 Resilience Pass.</strong> From deriving polygenic risk ensembles on high-dimensional genomic GWAS data and indexing 42K papers with FAISS IVFFlat to building Next.js App Router platforms, 1,699-line agent tool loops, and zero-downtime multi-DB architectures &mdash; I engineer production AI systems grounded in mathematical research depth and full-stack software craftsmanship.
       </p>
       <div class="hero-cta">
-        <a href="#projects" class="btn-primary">View Projects &#8594;</a>
-        <a href="assets/venkateshp_aiml_2026.pdf" download class="btn-ghost">&#8595; Resume</a>
-        <a href="https://linkedin.com/in/venkatesh-ml" target="_blank" class="btn-ghost">LinkedIn &#8599;</a>
+        <a href="#projects" class="btn-primary">
+          View Selected Work
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="assets/venkateshp_aiml_2026.pdf" download class="btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Resume
+        </a>
+        <a href="https://linkedin.com/in/venkatesh-ml" target="_blank" class="btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
       </div>
       <div class="chips">
-        <div class="status-chip"><div class="status-dot"></div>Open to full-time ML/GenAI roles </div>
-        <div class="status-chip" style="color:var(--dim)">&#127760; Open to global relocation</div>
+        <div class="status-chip"><div class="status-dot"></div>Open to AI Engineer, ML Systems Architect &amp; Full-Stack AI Roles</div>
+        <div class="status-chip" style="color:var(--dim)">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:2px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          Open to global relocation &amp; remote
+        </div>
       </div>
     </div>
     <div class="profile-card">
@@ -287,7 +310,7 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
       <div class="profile-footer">
         <div>
           <div class="profile-name">Venkatesh P</div>
-          <div class="profile-role">ML Engineer, GenAI Developer</div>
+          <div class="profile-role">AI Engineer &middot; Full-Stack &amp; ML Architect</div>
         </div>
         <div class="status-dot"></div>
       </div>
@@ -297,24 +320,48 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
 
 <div id="metrics">
   <div class="mc">
+    <div class="mc-top">
+      <div class="mc-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+      </div>
+      <span class="mc-tag">VECTOR MATH</span>
+    </div>
     <span class="mv">2,979<span>/s</span></span>
     <div class="ml">FAISS QPS</div>
-    <div class="mn">IVFFlat &middot; 42,549 papers &middot; free-tier host</div>
+    <div class="mn">IVFFlat vector index &middot; 42,549 papers &middot; 0.31ms p50</div>
   </div>
   <div class="mc">
-    <span class="mv">0.31<span>ms</span></span>
-    <div class="ml">p50 Latency</div>
-    <div class="mn">p95 = 0.53ms &middot; 384-dim embeddings</div>
-  </div>
-  <div class="mc">
-    <span class="mv">55<span>&times;</span></span>
-    <div class="ml">Cache Speedup</div>
-    <div class="mn">LRU cache &middot; PaperLens repeated queries</div>
-  </div>
-  <div class="mc">
+    <div class="mc-top">
+      <div class="mc-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="m17 6-2.5-2.5"/><path d="m7 18 2.5 2.5"/><path d="M2 9c6.667 6 13.333 0 20 6"/></svg>
+      </div>
+      <span class="mc-tag">RESEARCH ML</span>
+    </div>
     <span class="mv">87.6<span>%</span></span>
     <div class="ml">MS Risk Accuracy</div>
-    <div class="mn">GWAS ensemble &middot; RUSA-funded research</div>
+    <div class="mn">GWAS polygenic risk ensemble &middot; RUSA study</div>
+  </div>
+  <div class="mc">
+    <div class="mc-top">
+      <div class="mc-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+      </div>
+      <span class="mc-tag">SYSTEM RELIABILITY</span>
+    </div>
+    <span class="mv">18<span>/18</span></span>
+    <div class="ml">Resilience Retest</div>
+    <div class="mn">Independent evaluation &middot; 6 reliability layers</div>
+  </div>
+  <div class="mc">
+    <div class="mc-top">
+      <div class="mc-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </div>
+      <span class="mc-tag">AGENT PIPELINE</span>
+    </div>
+    <span class="mv">98<span>%</span></span>
+    <div class="ml">Prompt Cache Hits</div>
+    <div class="mn">1-hour TTL &middot; 1,699-line shared agent loop</div>
   </div>
 </div>
 
@@ -358,6 +405,29 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
     <div class="proj-card">
       <div class="proj-meta">
         <span class="proj-num">02</span>
+        <span class="badge">Agentic AI &middot; Data Quality</span>
+      </div>
+      <div class="proj-body">
+        <div class="pt">Data Quality Agentic AI Workflow System</div>
+        <p class="pd">Enterprise agentic AI system automating end-to-end data quality workflows. Features automated AI schema profiling, dynamic domain classification, and multi-step agentic remediation pipelines. Powered by 3 workflow engines, <strong>30+ config-driven pages</strong>, dual-score health modeling, and role-based stewardship queues.</p>
+        <div class="pm">
+          <div class="pmi"><span class="pmv">30+</span><span class="pml">Pages &amp; Wizards</span></div>
+          <div class="pmi"><span class="pmv">3</span><span class="pml">AI Workflows</span></div>
+          <div class="pmi"><span class="pmv">11+</span><span class="pml">DB Tables</span></div>
+          <div class="pmi"><span class="pmv">Zero</span><span class="pml">Manual Setup</span></div>
+        </div>
+        <div class="ptags">
+          <span class="ptag">Next.js (App Router)</span><span class="ptag">React</span><span class="ptag">Redux Toolkit</span><span class="ptag">PostgreSQL</span><span class="ptag">Node.js/Express</span><span class="ptag">BullMQ</span><span class="ptag">isolated-vm</span><span class="ptag">Playwright</span>
+        </div>
+        <div class="plinks">
+          <a href="https://github.com/venkatesh-hyper" target="_blank" class="pl pf">&#8599; GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-meta">
+        <span class="proj-num">03</span>
         <span class="badge">Biology based ML &middot; Research</span>
       </div>
       <div class="proj-body">
@@ -379,24 +449,29 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
 
     <div class="proj-card">
       <div class="proj-meta">
-        <span class="proj-num">03</span>
-        <span class="badge">RAG System</span>
+        <span class="proj-num">04</span>
+        <span class="badge">MCP Architecture &middot; Action Agents</span>
       </div>
       <div class="proj-body">
-        <div class="pt">Enterprise Ticket Analysis Bot</div>
-        <p class="pd">RAG pipeline over 70MB+ of enterprise ticket logs — surfaces answers keyword search can't find. PDF &rarr; chunking &rarr; SentenceTransformer embeddings &rarr; ChromaDB &rarr; Groq Llama-4 Scout delivers contextual Q&amp;A; REST API via FastAPI, ops dashboard via Streamlit.</p>
+        <div class="pt">MCP-Level Agentic AI Workflow Platform</div>
+        <p class="pd">Production-grade, auto-connectable, and MCP-accessible agentic AI platform capable of executing end-to-end actions across the entire enterprise application suite. Features a <strong>1,699-line shared agent tool loop</strong>, 6 LLM providers, 6 resilience layers (JSON repair, fail-closed fallback), and prompt caching hitting <strong>87&ndash;98% cache hit rate</strong> with persistent 3072-dim RAG workspaces. Hardened to <strong>18/18 on independent evaluation</strong>.</p>
+        <div class="pm">
+          <div class="pmi"><span class="pmv">18/18</span><span class="pml">Retest Score</span></div>
+          <div class="pmi"><span class="pmv">6</span><span class="pml">LLM Providers</span></div>
+          <div class="pmi"><span class="pmv">98%</span><span class="pml">Cache Hit Rate</span></div>
+        </div>
         <div class="ptags">
-          <span class="ptag">ChromaDB</span><span class="ptag">Groq Llama-4 Scout</span><span class="ptag">SentenceTransformers</span><span class="ptag">FastAPI</span><span class="ptag">Streamlit</span>
+          <span class="ptag">Node.js</span><span class="ptag">MCP Protocol</span><span class="ptag">Azure AI Foundry</span><span class="ptag">Redis</span><span class="ptag">BullMQ</span><span class="ptag">React</span><span class="ptag">isolated-vm</span><span class="ptag">text-embedding-3-large</span>
         </div>
         <div class="plinks">
-          <a href="https://github.com/venkatesh-hyper/ticket_bot_llm" target="_blank" class="pl pf">&#8599; GitHub</a>
+          <a href="https://github.com/venkatesh-hyper" target="_blank" class="pl pf">&#8599; GitHub</a>
         </div>
       </div>
     </div>
 
     <div class="proj-card">
       <div class="proj-meta">
-        <span class="proj-num">04</span>
+        <span class="proj-num">05</span>
         <span class="badge">LLM + RAG</span>
       </div>
       <div class="proj-body">
@@ -413,7 +488,24 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
 
     <div class="proj-card">
       <div class="proj-meta">
-        <span class="proj-num">05</span>
+        <span class="proj-num">06</span>
+        <span class="badge">RAG System</span>
+      </div>
+      <div class="proj-body">
+        <div class="pt">Enterprise Ticket Analysis Bot</div>
+        <p class="pd">RAG pipeline over 70MB+ of enterprise ticket logs — surfaces answers keyword search can't find. PDF &rarr; chunking &rarr; SentenceTransformer embeddings &rarr; ChromaDB &rarr; Groq Llama-4 Scout delivers contextual Q&amp;A; REST API via FastAPI, ops dashboard via Streamlit.</p>
+        <div class="ptags">
+          <span class="ptag">ChromaDB</span><span class="ptag">Groq Llama-4 Scout</span><span class="ptag">SentenceTransformers</span><span class="ptag">FastAPI</span><span class="ptag">Streamlit</span>
+        </div>
+        <div class="plinks">
+          <a href="https://github.com/venkatesh-hyper/ticket_bot_llm" target="_blank" class="pl pf">&#8599; GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-meta">
+        <span class="proj-num">07</span>
         <span class="badge">Computer Vision</span>
       </div>
       <div class="proj-body">
@@ -437,16 +529,17 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
   <div class="exp-list">
     <div class="exp-item">
       <div>
-        <span class="ep">JAN 2024 &mdash; APR 2024</span>
-        <span class="etype">Internship</span>
+        <span class="ep">2024 &mdash; PRESENT</span>
+        <span class="etype">Architecture</span>
       </div>
       <div>
-        <div class="er">AI/ML Engineer Intern</div>
-        <div class="ec">NASO Technologies</div>
+        <div class="er">Lead AI Systems Engineer &amp; Full-Stack Architect</div>
+        <div class="ec">Rohnium India Private Limited &middot; US-Based IT / Offshore Engineering</div>
         <ul class="eb">
-          <li><strong>Shipped Well.AI to production</strong> in 4 months — LangChain + HuggingFace RAG pipeline on GCP with Supabase audit logging for every session.</li>
-          <li><strong>Reduced environment setup from hours to one command</strong> by Dockerising all microservices and standardising multi-service deployment configs.</li>
-          <li>Designed prompt-engineering workflows for medical domain reasoning; measurably improved LLM answer relevance on clinical queries.</li>
+          <li><strong>Data Quality Agentic AI Workflow System</strong>: Architected an enterprise-scale agentic AI workflow platform automating schema profiling, domain classification, and multi-step remediation pipelines across 30+ config-driven pages and 11+ PostgreSQL tables.</li>
+          <li><strong>MCP-Level Agentic AI Workflow Platform</strong>: Engineered an auto-connectable, MCP-accessible agentic AI platform enabling natural-language conversational execution across all application endpoints &mdash; powered by a 1,699-line shared agent loop, 6 resilience layers, and 87&ndash;98% prompt caching (18/18 independent retest score).</li>
+          <li><strong>Zero-Downtime Multi-DB Architecture</strong>: Led zero-downtime database migrations (11 core tables migrated between config &amp; data DBs, 30 raw-SQL queries rewritten) and deployed multi-tenant schema isolation across local, staging, and production environments.</li>
+          <li><strong>Zero-Code QC Pipelines</strong>: Built enterprise document quality systems using Anthropic Vision (VLM) hybrid blind extraction and targeted discrepancy verification without writing custom code.</li>
         </ul>
       </div>
     </div>
@@ -459,9 +552,24 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
         <div class="er">Machine Learning Researcher</div>
         <div class="ec">RUSA Project &middot; University of Madras</div>
         <ul class="eb">
-          <li><strong>87.6% accuracy on MS genetic risk prediction</strong> — engineered polygenic SNP features from GWAS data; trained Random Forest + ensemble models on high-dimensional genomic input.</li>
+          <li><strong>87.6% accuracy on MS genetic risk prediction</strong> &mdash; engineered polygenic SNP features from GWAS data; trained Random Forest + ensemble models on high-dimensional genomic input.</li>
           <li>Interpretability dashboard with SHAP and polygenic risk scoring <strong>adopted by the active research team</strong> for ongoing clinical analysis.</li>
-          <li>Reproducible containerised ML pipeline on GCP with DVC data versioning — experiments tracked and re-runnable by any team member.</li>
+          <li>Reproducible containerised ML pipeline on GCP with DVC data versioning &mdash; experiments tracked and re-runnable by any team member.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <span class="ep">JAN 2024 &mdash; APR 2024</span>
+        <span class="etype">Internship</span>
+      </div>
+      <div>
+        <div class="er">AI/ML Engineer Intern</div>
+        <div class="ec">NASO Technologies</div>
+        <ul class="eb">
+          <li><strong>Shipped Well.AI to production</strong> in 4 months &mdash; LangChain + HuggingFace RAG pipeline on GCP with Supabase audit logging for every session.</li>
+          <li><strong>Reduced environment setup from hours to one command</strong> by Dockerising all microservices and standardising multi-service deployment configs.</li>
+          <li>Designed prompt-engineering workflows for medical domain reasoning; measurably improved LLM answer relevance on clinical queries.</li>
         </ul>
       </div>
     </div>
@@ -474,34 +582,46 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
   <div class="skills-layout">
     <div>
       <div class="sg">
-        <div class="sgn">LLM / GenAI</div>
+        <div class="sgn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a8 8 0 0 0-8 8c0 3.3 2 6.2 5 7.4V20a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2.6c3-1.2 5-4.1 5-7.4a8 8 0 0 0-8-8z"/><path d="M9 10h.01"/><path d="M15 10h.01"/></svg>
+          Autonomous AI &amp; Agent Systems
+        </div>
         <div class="sp">
-          <span class="spill">RAG Pipelines</span><span class="spill">FAISS</span><span class="spill">ChromaDB</span><span class="spill">LangChain</span><span class="spill">sentence-transformers</span><span class="spill">Groq API</span><span class="spill">HuggingFace</span><span class="spill">Prompt Engineering</span><span class="spill">LoRA / QLoRA</span>
+          <span class="spill">Azure AI Foundry</span><span class="spill">Agent Tool Loops</span><span class="spill">Multi-Provider LLMs</span><span class="spill">RAG Pipelines</span><span class="spill">FAISS</span><span class="spill">ChromaDB</span><span class="spill">LangChain</span><span class="spill">Prompt Caching (98%)</span><span class="spill">Vision Models (VLM)</span><span class="spill">Input Guardrails</span><span class="spill">isolated-vm</span>
         </div>
       </div>
       <div class="sg">
-        <div class="sgn">ML / Deep Learning</div>
+        <div class="sgn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M3 12h6"/><path d="M15 12h6"/><path d="M12 3v6"/><path d="M12 15v6"/><circle cx="3" cy="12" r="1.5"/><circle cx="21" cy="12" r="1.5"/><circle cx="12" cy="3" r="1.5"/><circle cx="12" cy="21" r="1.5"/></svg>
+          Research ML &amp; Deep Learning
+        </div>
         <div class="sp">
-          <span class="spill">PyTorch</span><span class="spill">TensorFlow</span><span class="spill">scikit-learn</span><span class="spill">XGBoost</span><span class="spill">CNNs</span><span class="spill">Transformers</span><span class="spill">MLflow</span><span class="spill">SHAP</span>
+          <span class="spill">PyTorch</span><span class="spill">TensorFlow</span><span class="spill">scikit-learn</span><span class="spill">XGBoost</span><span class="spill">CNNs</span><span class="spill">Transformers</span><span class="spill">SHAP</span><span class="spill">DVC</span><span class="spill">MLflow</span><span class="spill">Transfer Learning</span><span class="spill">Statistical Genetics</span>
         </div>
       </div>
       <div class="sg">
-        <div class="sgn">Backend &amp; MLOps</div>
+        <div class="sgn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          Full-Stack &amp; Platform Architecture
+        </div>
         <div class="sp">
-          <span class="spill">FastAPI</span><span class="spill">Docker</span><span class="spill">Docker Compose</span><span class="spill">GitHub Actions</span><span class="spill">GCP</span><span class="spill">AWS EC2 / S3</span><span class="spill">DVC</span><span class="spill">HuggingFace Spaces</span>
+          <span class="spill">Next.js (App Router)</span><span class="spill">React</span><span class="spill">TypeScript</span><span class="spill">Redux Toolkit</span><span class="spill">React Query</span><span class="spill">Studio/Viewer Architecture</span><span class="spill">Config-Driven Page Builder</span><span class="spill">Playwright E2E</span><span class="spill">MUI</span><span class="spill">Streamlit</span>
         </div>
       </div>
       <div class="sg">
-        <div class="sgn">Languages &amp; Data</div>
+        <div class="sgn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+          Distributed Systems &amp; Cloud Data
+        </div>
         <div class="sp">
-          <span class="spill">Python</span><span class="spill">SQL</span><span class="spill">Bash</span><span class="spill">Pandas</span><span class="spill">NumPy</span><span class="spill">PostgreSQL</span><span class="spill">Streamlit</span>
+          <span class="spill">Python</span><span class="spill">Node.js</span><span class="spill">FastAPI</span><span class="spill">PostgreSQL (Multi-DB)</span><span class="spill">Redis</span><span class="spill">BullMQ</span><span class="spill">Docker</span><span class="spill">GCP</span><span class="spill">Azure Container Apps</span><span class="spill">SQL</span><span class="spill">Bash</span><span class="spill">Git</span>
         </div>
       </div>
     </div>
     <div>
       <div class="cred-card">
         <div class="cred-title">Education</div>
-        <div class="cred-sub">Master of Computer Applications (AI/ML) &mdash; University of Madras, Chennai &middot; 2023&ndash;2025<br>B.Sc. Biotechnology &middot; 2020&ndash;2023 &mdash; rare interdisciplinary base for genomics ML</div>
+        <div class="cred-sub">Master of Computer Applications (AI/ML) &mdash; University of Madras, Chennai &middot; 2023&ndash;2025<br>B.Sc. Biotechnology &middot; 2020&ndash;2023 &mdash; rare interdisciplinary base bridging analytical biology and platform engineering</div>
         <div class="cred-title">Certifications</div>
         <div class="cert-list">
           <div class="cert-item"><div class="cdot"></div><span class="cname">AWS Data Engineering Bootcamp</span><span class="csrc">Udemy &middot; 2024</span></div>
@@ -518,36 +638,66 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
   <h2>Awards &amp; <em>highlights.</em></h2>
   <div class="ach-grid">
     <div class="ach-card">
-      <span class="ai">&#129352;</span>
+      <div class="ach-card-head">
+        <div class="ai-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.45 1-1 1H7.5c-.28 0-.5.22-.5.5v1.5c0 .28.22.5.5.5h9c.28 0 .5-.22.5-.5V19.5c0-.28-.22-.5-.5-.5H15c-.55 0-1-.45-1-1v-2.34"/><path d="M18 4H6v7a6 6 0 0 0 12 0V4z"/></svg>
+        </div>
+        <span class="ach-num">01</span>
+      </div>
       <div class="at">Top 5% — National AI Hackathon</div>
       <div class="ad">National Finalist out of 500+ participants. Competing at national level as a grad student says more than a certificate.</div>
     </div>
     <div class="ach-card">
-      <span class="ai">&#128300;</span>
+      <div class="ach-card-head">
+        <div class="ai-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>
+        </div>
+        <span class="ach-num">02</span>
+      </div>
       <div class="at">RUSA Research Fellow</div>
-      <div class="ad">University-funded research grant — 87.6% accuracy on MS genetic risk prediction. Not a class project. A funded study.</div>
+      <div class="ad">University-funded grant &mdash; 87.6% accuracy on MS genetic risk prediction. Model and SHAP dashboard adopted by the active research team.</div>
     </div>
-    <a href="https://medium.com/@venkateshpvnky9" target="_blank" style="text-decoration:none;color:inherit">
+    <div class="ach-card">
+      <div class="ach-card-head">
+        <div class="ai-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <span class="ach-num">03</span>
+      </div>
+      <div class="at">18/18 Resilience &amp; Security Retest</div>
+      <div class="ad">Hardened enterprise AI assistant from 6.7/10 to 18/18 pass on independent evaluation across 6 reliability layers and injection guards.</div>
+    </div>
+    <div class="ach-card">
+      <div class="ach-card-head">
+        <div class="ai-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+        </div>
+        <span class="ach-num">04</span>
+      </div>
+      <div class="at">Zero-Downtime Data Architecture</div>
+      <div class="ad">Migrated 11 core tables from config DB to data DB, refactored 30 raw-SQL queries, and deployed multi-tenant schemas without downtime.</div>
+    </div>
+    <a href="https://medium.com/@venkateshpvnky9" target="_blank" style="text-decoration:none;color:inherit;display:block">
       <div class="ach-card" style="height:100%">
-        <span class="ai">&#9998;&#65039;</span>
+        <div class="ach-card-head">
+          <div class="ai-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/><path d="m15 5 3 3"/></svg>
+          </div>
+          <span class="ach-num">05 &#8599;</span>
+        </div>
         <div class="at">Technical Writer on Medium</div>
         <div class="ad">Published: EDA techniques, NLP pipelines, Genomics ML. Writing is how I verify I actually understand something. &#8599;</div>
       </div>
     </a>
     <div class="ach-card">
-      <span class="ai">&#127760;</span>
-      <div class="at">Rotaract VP &mdash; 150+ Mentored</div>
-      <div class="ad">Led 5+ AI awareness events. Mentored 150+ students in physics and tech. Communication and leadership, not just code.</div>
-    </div>
-    <div class="ach-card">
-      <span class="ai">&#127891;</span>
+      <div class="ach-card-head">
+        <div class="ai-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="m17 6-2.5-2.5"/><path d="m14 8-1-1"/><path d="m7 18 2.5 2.5"/><path d="m3.5 14.5.5.5"/><path d="m20 9 .5.5"/><path d="m6.5 12.5 1 1"/><path d="m16.5 10.5 1 1"/><path d="m10 16 1 1"/><path d="M2 9c6.667 6 13.333 0 20 6"/></svg>
+        </div>
+        <span class="ach-num">06</span>
+      </div>
       <div class="at">Biotech &times; ML &mdash; Rare Stack</div>
       <div class="ad">B.Sc. Biotechnology + MCA (AI/ML). Most ML engineers can't read a GWAS study. I can build one and productionise it.</div>
-    </div>
-    <div class="ach-card">
-      <span class="ai">&#9729;&#65039;</span>
-      <div class="at">Deployed on GCP + AWS</div>
-      <div class="ad">AWS Data Engineering Bootcamp + ML A&ndash;Z. Production deployments on GCP (internship) and AWS (personal projects).</div>
     </div>
   </div>
 </section>
@@ -556,30 +706,45 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
   <div class="eyebrow"><span class="en">05</span><div class="el"></div><span class="et">Get in Touch</span></div>
   <div class="contact-grid">
     <div>
-      <div class="contact-headline">Ready to scale<br>your ML pipelines?<br><em>Let's build.</em></div>
-      <p class="contact-desc">Open to ML Engineer, GenAI developer and Data Scientist roles — Chennai, Hyderabad, remote, or global relocation. Response within 24 hours, guaranteed.</p>
+      <div class="contact-headline">Ready to scale<br>your ML &amp; AI systems?<br><em>Let's build.</em></div>
+      <p class="contact-desc">Open to ML Engineer, AI Platform Engineer, and Software Architect roles — Chennai, Hyderabad, remote, or global relocation. Response within 24 hours, guaranteed.</p>
       <div class="clinks">
         <a href="mailto:venkateshpvnky9@gmail.com" class="clink">
+          <div class="clink-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
           <div class="ci">Email</div>
           <div class="cval">venkateshpvnky9@gmail.com</div>
           <div class="carr">&#8594;</div>
         </a>
-        <a href="whatsapp://send?abid=phonenumber&text=Hello%2C%20World!" class="clink">
+        <a href="https://wa.me/919176636234" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
           <div class="ci">WhatsApp</div>
           <div class="cval">+91 91766 36234</div>
           <div class="carr">&#8594;</div>
         </a>
         <a href="https://linkedin.com/in/venkatesh-ml" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
           <div class="ci">LinkedIn</div>
           <div class="cval">linkedin.com/in/venkatesh-ml</div>
           <div class="carr">&#8594;</div>
         </a>
         <a href="https://github.com/venkatesh-hyper" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </div>
           <div class="ci">GitHub</div>
           <div class="cval">github.com/venkatesh-hyper</div>
           <div class="carr">&#8594;</div>
         </a>
         <a href="https://medium.com/@venkateshpvnky9" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/><path d="m15 5 3 3"/></svg>
+          </div>
           <div class="ci">Medium</div>
           <div class="cval">medium.com/@venkateshpvnky9</div>
           <div class="carr">&#8594;</div>
@@ -594,19 +759,25 @@ footer p{font-family:var(--mono);font-size:11px;color:rgba(247,246,242,.35);lett
       <div class="cpl">Location</div>
       <div class="cpv">Chennai, India &middot; Remote &middot; Global Relocation</div>
       <div class="cpl">Target Roles</div>
-      <div class="cpv">ML Engineer &middot; Data Scientist &middot; AI Engineer</div>
+      <div class="cpv">AI Engineer &middot; ML Systems Architect &middot; Full-Stack AI</div>
       <div class="cpl">Response Time</div>
       <div class="cpv" style="margin-bottom:0">Within 24 hours</div>
       <div class="cpctas">
-        <a href="https://wa.me/919176636234" target="_blank" class="btn-primary" style="justify-content:center">&#9993; Message on WhatsApp</a>
-        <a href="assets/venkateshp_aiml_2026.pdf" download class="btn-ghost" style="justify-content:center">&#8595; Download Resume</a>
+        <a href="https://wa.me/919176636234" target="_blank" class="btn-primary" style="justify-content:center">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Message on WhatsApp
+        </a>
+        <a href="assets/venkateshp_aiml_2026.pdf" download class="btn-ghost" style="justify-content:center">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Resume
+        </a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <p>&copy; 2026 Venkatesh P &mdash; ML Engineer ,GenAi Developer, Chennai</p>
+  <p>&copy; 2026 Venkatesh P &mdash; AI Systems Architect &middot; Research ML &middot; Full-Stack Software</p>
   <div class="flinks">
     <a href="https://github.com/venkatesh-hyper" target="_blank">GitHub</a>
     <a href="https://linkedin.com/in/venkatesh-ml" target="_blank">LinkedIn</a>
